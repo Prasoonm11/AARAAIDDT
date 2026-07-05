@@ -539,7 +539,9 @@ export const useDriverStore = create<DriverState>((set, get) => ({
     }));
 
     try {
-      const response = await fetch('http://localhost:5000/api/ai/train', {
+      const API_BASE = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000';
+      const response = await fetch(`${API_BASE}/api/ai/train`, {
+
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ epochs })

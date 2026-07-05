@@ -1,7 +1,9 @@
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import { useDriverStore, DriverProfile } from '../store/driverStore';
 
-const BASE_URL = 'http://localhost:5000/api';
+const API_BASE = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000';
+const BASE_URL = `${API_BASE}/api`;
+
 
 // Fetch all driver profiles
 export function useDrivers() {

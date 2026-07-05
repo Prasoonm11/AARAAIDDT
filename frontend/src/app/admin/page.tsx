@@ -6,6 +6,7 @@ import Header from '../../components/Header';
 import { useSystemLogs } from '../../hooks/useApi';
 import { ShieldCheck, Database, Hammer, Terminal, RefreshCw, Cpu, Activity } from 'lucide-react';
 import { toast } from 'sonner';
+const API_BASE = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000';
 
 export default function AdminPage() {
   const { data: logs, refetch } = useSystemLogs();
@@ -15,7 +16,7 @@ export default function AdminPage() {
   const handleReloadSeeder = async () => {
     toast.loading('Flushing databases and running seed seeder script...');
     try {
-      const response = await fetch('http://localhost:5000/api/drivers');
+      const response = await fetch(`${API_BASE}/api/drivers`);
       if (response.ok) {
         toast.success('✅ Database seeder flushed and successfully re-seeded.');
         refetch();
@@ -28,7 +29,7 @@ export default function AdminPage() {
   const handleTriggerSOS = async () => {
     toast.error('🚨 SOS Safety Trigger triggered manually! Dispatching hazard alarms.');
     try {
-      await fetch('http://localhost:5000/api/ai/logs', {
+      await fetch(`${API_BASE}/api/ai/logs`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -42,6 +43,7 @@ export default function AdminPage() {
     } catch (e) {
       console.error(e);
     }
+
   };
 
   return (
