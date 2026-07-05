@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme {
+  --color-electric-blue: #0066cc;
+  --color-cyan: #00b3cc;
+  --color-purple: #7700cc;
+  --color-near-black: #030305;
+  --color-card-dark: #0a0a0f;
+  --color-border-dark: #0f1c30;
+  --color-neon-crimson: #cc0044;
+  --color-neon-emerald: #009944;
+}
+
+/* Sober, premium dashboard styling (no chunky gradients) */
+@layer utilities {
+  .glass-card {
+    background: #07070b;
+    border: 1px solid #0f1c30;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
+  }
+
+  .glass-card-hover {
+    transition: all 0.25s ease-in-out;
+  }
+  
+  .glass-card-hover:hover {
+    border-color: #0066cc;
+    box-shadow: 0 0 12px rgba(0, 102, 204, 0.15);
+  }
+
+  .border-glow-blue {
+    border-color: #0066cc;
+    box-shadow: 0 0 10px rgba(0, 102, 204, 0.1);
+  }
+
+  .glow-dot {
+    box-shadow: 0 0 6px currentColor;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #0f1c30;
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0066cc;
+}
+
+/* Biometric scanning effect overlay */
+.scanner-line {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #00b3cc, transparent);
+  animation: scan 3s linear infinite;
+}
+
+@keyframes scan {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(100%); }
+  100% { transform: translateY(0); }
+}
+
+/* Grid overlay background */
+.grid-bg {
+  background-size: 30px 30px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.01) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.01) 1px, transparent 1px);
+}
