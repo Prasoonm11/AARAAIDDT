@@ -1,0 +1,782 @@
+{
+  "drivers": [
+    {
+      "id": "raj",
+      "name": "Raj Kumar",
+      "role": "Driver",
+      "age": 34,
+      "photo": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=200",
+      "drivingStyle": "Eco-Friendly & Smooth",
+      "favoriteMusic": "Chill Electronic / Ambient Synth",
+      "seatPosition": {
+        "height": 45,
+        "recline": 15,
+        "distance": 60
+      },
+      "mirrorPosition": {
+        "left": 12,
+        "right": 14
+      },
+      "climate": {
+        "temp": 21.5,
+        "fanSpeed": 3,
+        "mode": "Auto Sync"
+      },
+      "steeringWeight": "Comfort",
+      "navigation": {
+        "home": "Tata Tech Hinjewadi, Pune",
+        "work": "Tata Motors Plant, Pimpri"
+      },
+      "chargingPreference": "Off-Peak Charging (10 PM - 6 AM)",
+      "riskProfile": "Low Risk",
+      "drivingScore": 94,
+      "safetyScore": 95,
+      "ecoScore": 96,
+      "aggressiveScore": 10,
+      "faceSignature": "face_raj_123",
+      "voiceSignature": "voice_raj_99",
+      "theme": "electric-blue",
+      "biometricConfidence": 98,
+      "authTime": 2.1,
+      "recentTrips": [
+        {
+          "id": "trip-1",
+          "date": "2026-07-04",
+          "distance": 28,
+          "duration": "42 mins",
+          "avgSpeed": 40,
+          "fuelEfficiency": "18.2 km/l",
+          "batteryCons": "14.5 kWh",
+          "co2Saved": "3.8 kg",
+          "score": 95
+        },
+        {
+          "id": "trip-2",
+          "date": "2026-07-03",
+          "distance": 15,
+          "duration": "25 mins",
+          "avgSpeed": 36,
+          "fuelEfficiency": "17.5 km/l",
+          "batteryCons": "15.1 kWh",
+          "co2Saved": "2.1 kg",
+          "score": 92
+        }
+      ]
+    },
+    {
+      "id": "aditi",
+      "name": "Aditi Sharma",
+      "role": "Engineer",
+      "age": 29,
+      "photo": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=200",
+      "drivingStyle": "Sporty & Dynamic",
+      "favoriteMusic": "Upbeat Rock / Indie Pop",
+      "seatPosition": {
+        "height": 30,
+        "recline": 10,
+        "distance": 45
+      },
+      "mirrorPosition": {
+        "left": 10,
+        "right": 10
+      },
+      "climate": {
+        "temp": 20,
+        "fanSpeed": 5,
+        "mode": "Face Flow"
+      },
+      "steeringWeight": "Sport",
+      "navigation": {
+        "home": "Baner, Pune",
+        "work": "Engineering R&D Center"
+      },
+      "chargingPreference": "High-Performance DC Fast Charging",
+      "riskProfile": "Medium Risk",
+      "drivingScore": 87,
+      "safetyScore": 85,
+      "ecoScore": 78,
+      "aggressiveScore": 35,
+      "faceSignature": "face_aditi_456",
+      "voiceSignature": "voice_aditi_88",
+      "theme": "cyan-purple",
+      "biometricConfidence": 99,
+      "authTime": 1.8,
+      "recentTrips": [
+        {
+          "id": "trip-3",
+          "date": "2026-07-04",
+          "distance": 45,
+          "duration": "50 mins",
+          "avgSpeed": 54,
+          "fuelEfficiency": "14.1 km/l",
+          "batteryCons": "18.2 kWh",
+          "co2Saved": "5.2 kg",
+          "score": 86
+        },
+        {
+          "id": "trip-4",
+          "date": "2026-07-02",
+          "distance": 30,
+          "duration": "35 mins",
+          "avgSpeed": 51,
+          "fuelEfficiency": "15.0 km/l",
+          "batteryCons": "17.5 kWh",
+          "co2Saved": "3.6 kg",
+          "score": 88
+        }
+      ]
+    },
+    {
+      "id": "john",
+      "name": "John Doe",
+      "role": "Fleet Manager",
+      "age": 42,
+      "photo": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=200",
+      "drivingStyle": "Defensive & Steady",
+      "favoriteMusic": "Classic Rock & Podcasts",
+      "seatPosition": {
+        "height": 50,
+        "recline": 18,
+        "distance": 70
+      },
+      "mirrorPosition": {
+        "left": 15,
+        "right": 15
+      },
+      "climate": {
+        "temp": 22,
+        "fanSpeed": 2,
+        "mode": "Floor Flow"
+      },
+      "steeringWeight": "Comfort",
+      "navigation": {
+        "home": "Kalyani Nagar, Pune",
+        "work": "Logistics Depot A"
+      },
+      "chargingPreference": "Daily Scheduled AC Slow Charging",
+      "riskProfile": "Very Low Risk",
+      "drivingScore": 96,
+      "safetyScore": 98,
+      "ecoScore": 95,
+      "aggressiveScore": 5,
+      "faceSignature": "face_john_789",
+      "voiceSignature": "voice_john_77",
+      "theme": "amber-orange",
+      "biometricConfidence": 97,
+      "authTime": 2.5,
+      "recentTrips": [
+        {
+          "id": "trip-5",
+          "date": "2026-07-04",
+          "distance": 110,
+          "duration": "2.5 hours",
+          "avgSpeed": 44,
+          "fuelEfficiency": "19.5 km/l",
+          "batteryCons": "13.1 kWh",
+          "co2Saved": "15.5 kg",
+          "score": 97
+        },
+        {
+          "id": "trip-6",
+          "date": "2026-07-03",
+          "distance": 85,
+          "duration": "2.0 hours",
+          "avgSpeed": 42,
+          "fuelEfficiency": "18.8 km/l",
+          "batteryCons": "13.6 kWh",
+          "co2Saved": "11.8 kg",
+          "score": 95
+        }
+      ]
+    },
+    {
+      "id": "priya",
+      "name": "Priya Patel",
+      "role": "Driver",
+      "age": 31,
+      "photo": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=200",
+      "drivingStyle": "Balanced & Relaxed",
+      "favoriteMusic": "Classical / Acoustic Jazz",
+      "seatPosition": {
+        "height": 40,
+        "recline": 12,
+        "distance": 50
+      },
+      "mirrorPosition": {
+        "left": 11,
+        "right": 12
+      },
+      "climate": {
+        "temp": 23,
+        "fanSpeed": 1,
+        "mode": "Quiet Wind"
+      },
+      "steeringWeight": "Standard",
+      "navigation": {
+        "home": "Wakad, Pune",
+        "work": "TCS Sahyadri Park"
+      },
+      "chargingPreference": "Eco Mode Smart Charging",
+      "riskProfile": "Low Risk",
+      "drivingScore": 91,
+      "safetyScore": 92,
+      "ecoScore": 90,
+      "aggressiveScore": 12,
+      "faceSignature": "face_priya_101",
+      "voiceSignature": "voice_priya_66",
+      "theme": "emerald-green",
+      "biometricConfidence": 96,
+      "authTime": 2.2,
+      "recentTrips": [
+        {
+          "id": "trip-7",
+          "date": "2026-07-04",
+          "distance": 18,
+          "duration": "30 mins",
+          "avgSpeed": 36,
+          "fuelEfficiency": "16.8 km/l",
+          "batteryCons": "15.8 kWh",
+          "co2Saved": "2.4 kg",
+          "score": 90
+        },
+        {
+          "id": "trip-8",
+          "date": "2026-07-03",
+          "distance": 20,
+          "duration": "32 mins",
+          "avgSpeed": 37,
+          "fuelEfficiency": "17.0 km/l",
+          "batteryCons": "15.5 kWh",
+          "co2Saved": "2.8 kg",
+          "score": 92
+        }
+      ]
+    },
+    {
+      "id": "chauffeur",
+      "name": "Chauffeur AI",
+      "role": "Guest",
+      "age": 0,
+      "photo": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=200",
+      "drivingStyle": "Ultra-Smooth Autonomous",
+      "favoriteMusic": "Lo-Fi Jazz / Calm Rain Binaural",
+      "seatPosition": {
+        "height": 55,
+        "recline": 25,
+        "distance": 80
+      },
+      "mirrorPosition": {
+        "left": 0,
+        "right": 0
+      },
+      "climate": {
+        "temp": 22.5,
+        "fanSpeed": 2,
+        "mode": "Indirect Breeze"
+      },
+      "steeringWeight": "Autonomous",
+      "navigation": {
+        "home": "Flexible Autonomous Roaming",
+        "work": "Tata Tech HQ"
+      },
+      "chargingPreference": "Automatic Induction Charging",
+      "riskProfile": "Zero Risk",
+      "drivingScore": 99,
+      "safetyScore": 100,
+      "ecoScore": 98,
+      "aggressiveScore": 1,
+      "faceSignature": "chauffeur_face",
+      "voiceSignature": "chauffeur_voice",
+      "theme": "deep-purple",
+      "biometricConfidence": 100,
+      "authTime": 0.5,
+      "recentTrips": [
+        {
+          "id": "trip-9",
+          "date": "2026-07-04",
+          "distance": 50,
+          "duration": "60 mins",
+          "avgSpeed": 50,
+          "fuelEfficiency": "20.0 km/l",
+          "batteryCons": "12.0 kWh",
+          "co2Saved": "7.1 kg",
+          "score": 99
+        }
+      ]
+    },
+    {
+      "id": "alex",
+      "name": "Prasoon Mathur",
+      "role": "Admin",
+      "age": 36,
+      "photo": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&q=80&w=200",
+      "drivingStyle": "Custom & Technical",
+      "favoriteMusic": "Synthwave / Cyberpunk Soundtrack",
+      "seatPosition": {
+        "height": 35,
+        "recline": 12,
+        "distance": 55
+      },
+      "mirrorPosition": {
+        "left": 11,
+        "right": 11
+      },
+      "climate": {
+        "temp": 19.5,
+        "fanSpeed": 4,
+        "mode": "Max AC"
+      },
+      "steeringWeight": "Sport Dynamic",
+      "navigation": {
+        "home": "Koregaon Park, Pune",
+        "work": "Tata R&D Lab"
+      },
+      "chargingPreference": "Manual Override Fast Charge",
+      "riskProfile": "Low Risk",
+      "drivingScore": 92,
+      "safetyScore": 91,
+      "ecoScore": 85,
+      "aggressiveScore": 18,
+      "faceSignature": "face_alex_007",
+      "voiceSignature": "voice_alex_07",
+      "theme": "crimson-pink",
+      "biometricConfidence": 99,
+      "authTime": 1.5,
+      "recentTrips": [
+        {
+          "id": "trip-10",
+          "date": "2026-07-04",
+          "distance": 35,
+          "duration": "40 mins",
+          "avgSpeed": 52,
+          "fuelEfficiency": "15.5 km/l",
+          "batteryCons": "16.8 kWh",
+          "co2Saved": "4.5 kg",
+          "score": 93
+        }
+      ]
+    }
+  ],
+  "trips": [
+    {
+      "id": "trip-1",
+      "date": "2026-07-04",
+      "distance": 28,
+      "duration": "42 mins",
+      "avgSpeed": 40,
+      "fuelEfficiency": "18.2 km/l",
+      "batteryCons": "14.5 kWh",
+      "co2Saved": "3.8 kg",
+      "score": 95,
+      "driverId": "raj"
+    },
+    {
+      "id": "trip-2",
+      "date": "2026-07-03",
+      "distance": 15,
+      "duration": "25 mins",
+      "avgSpeed": 36,
+      "fuelEfficiency": "17.5 km/l",
+      "batteryCons": "15.1 kWh",
+      "co2Saved": "2.1 kg",
+      "score": 92,
+      "driverId": "raj"
+    },
+    {
+      "id": "trip-3",
+      "date": "2026-07-04",
+      "distance": 45,
+      "duration": "50 mins",
+      "avgSpeed": 54,
+      "fuelEfficiency": "14.1 km/l",
+      "batteryCons": "18.2 kWh",
+      "co2Saved": "5.2 kg",
+      "score": 86,
+      "driverId": "aditi"
+    },
+    {
+      "id": "trip-4",
+      "date": "2026-07-02",
+      "distance": 30,
+      "duration": "35 mins",
+      "avgSpeed": 51,
+      "fuelEfficiency": "15.0 km/l",
+      "batteryCons": "17.5 kWh",
+      "co2Saved": "3.6 kg",
+      "score": 88,
+      "driverId": "aditi"
+    },
+    {
+      "id": "trip-5",
+      "date": "2026-07-04",
+      "distance": 110,
+      "duration": "2.5 hours",
+      "avgSpeed": 44,
+      "fuelEfficiency": "19.5 km/l",
+      "batteryCons": "13.1 kWh",
+      "co2Saved": "15.5 kg",
+      "score": 97,
+      "driverId": "john"
+    },
+    {
+      "id": "trip-6",
+      "date": "2026-07-03",
+      "distance": 85,
+      "duration": "2.0 hours",
+      "avgSpeed": 42,
+      "fuelEfficiency": "18.8 km/l",
+      "batteryCons": "13.6 kWh",
+      "co2Saved": "11.8 kg",
+      "score": 95,
+      "driverId": "john"
+    },
+    {
+      "id": "trip-7",
+      "date": "2026-07-04",
+      "distance": 18,
+      "duration": "30 mins",
+      "avgSpeed": 36,
+      "fuelEfficiency": "16.8 km/l",
+      "batteryCons": "15.8 kWh",
+      "co2Saved": "2.4 kg",
+      "score": 90,
+      "driverId": "priya"
+    },
+    {
+      "id": "trip-8",
+      "date": "2026-07-03",
+      "distance": 20,
+      "duration": "32 mins",
+      "avgSpeed": 37,
+      "fuelEfficiency": "17.0 km/l",
+      "batteryCons": "15.5 kWh",
+      "co2Saved": "2.8 kg",
+      "score": 92,
+      "driverId": "priya"
+    },
+    {
+      "id": "trip-9",
+      "date": "2026-07-04",
+      "distance": 50,
+      "duration": "60 mins",
+      "avgSpeed": 50,
+      "fuelEfficiency": "20.0 km/l",
+      "batteryCons": "12.0 kWh",
+      "co2Saved": "7.1 kg",
+      "score": 99,
+      "driverId": "chauffeur"
+    },
+    {
+      "id": "trip-10",
+      "date": "2026-07-04",
+      "distance": 35,
+      "duration": "40 mins",
+      "avgSpeed": 52,
+      "fuelEfficiency": "15.5 km/l",
+      "batteryCons": "16.8 kWh",
+      "co2Saved": "4.5 kg",
+      "score": 93,
+      "driverId": "alex"
+    }
+  ],
+  "maintenance": {
+    "batteryHealth": 92,
+    "brakePadsHealth": 84,
+    "tyresHealth": 78,
+    "oilHealth": 95,
+    "motorHealth": 91,
+    "coolantHealth": 88,
+    "predictions": {
+      "batteryFailureProb": 2.1,
+      "brakePadsRUL": "12,500 km",
+      "tyresRUL": "8,400 km",
+      "oilChangeDue": "15,000 km",
+      "coolantFailureProb": 3.5,
+      "motorRUL": "240,000 km"
+    }
+  },
+  "logs": [
+    {
+      "id": "log-1783222415469",
+      "timestamp": "2026-07-05T03:33:35.469Z",
+      "type": "VOICE_ASSISTANT_COMMAND",
+      "driverId": "raj",
+      "message": "Voice Command: \"set blower level to 1\" -> Response: \"❄️ Cabin cooling adjusted. Setting tempe...\"",
+      "confidence": 96,
+      "sensors": [
+        "Microphone_Array",
+        "Natural_Language_Processor"
+      ]
+    },
+    {
+      "id": "log-1783222406091",
+      "timestamp": "2026-07-05T03:33:26.091Z",
+      "type": "VOICE_ASSISTANT_COMMAND",
+      "driverId": "raj",
+      "message": "Voice Command: \"set AC temperature to 27\" -> Response: \"❄️ Cabin cooling adjusted. Setting tempe...\"",
+      "confidence": 96,
+      "sensors": [
+        "Microphone_Array",
+        "Natural_Language_Processor"
+      ]
+    },
+    {
+      "id": "log-1783222397746",
+      "timestamp": "2026-07-05T03:33:17.746Z",
+      "type": "VOICE_ASSISTANT_COMMAND",
+      "driverId": "raj",
+      "message": "Voice Command: \"set AC 10 to 27\" -> Response: \"❄️ Cabin cooling adjusted. Setting tempe...\"",
+      "confidence": 96,
+      "sensors": [
+        "Microphone_Array",
+        "Natural_Language_Processor"
+      ]
+    },
+    {
+      "id": "log-1783222392421",
+      "timestamp": "2026-07-05T03:33:12.421Z",
+      "type": "VOICE_ASSISTANT_COMMAND",
+      "driverId": "raj",
+      "message": "Voice Command: \"set ambient colour to Green\" -> Response: \"🎨 Ambient lighting adjusted to Sober Em...\"",
+      "confidence": 96,
+      "sensors": [
+        "Microphone_Array",
+        "Natural_Language_Processor"
+      ]
+    },
+    {
+      "id": "log-1783222171647",
+      "timestamp": "2026-07-05T03:29:31.647Z",
+      "type": "VOICE_ASSISTANT_COMMAND",
+      "driverId": "alex",
+      "message": "Voice Command: \"change ambient colour to Purple\" -> Response: \"🎨 Ambient lighting adjusted to Sober Pu...\"",
+      "confidence": 96,
+      "sensors": [
+        "Microphone_Array",
+        "Natural_Language_Processor"
+      ]
+    },
+    {
+      "id": "log-1783222162511",
+      "timestamp": "2026-07-05T03:29:22.511Z",
+      "type": "VOICE_ASSISTANT_COMMAND",
+      "driverId": "alex",
+      "message": "Voice Command: \"change temperature\" -> Response: \"❄️ Cabin cooling adjusted. Setting tempe...\"",
+      "confidence": 96,
+      "sensors": [
+        "Microphone_Array",
+        "Natural_Language_Processor"
+      ]
+    },
+    {
+      "id": "log-1783222152583",
+      "timestamp": "2026-07-05T03:29:12.583Z",
+      "type": "VOICE_ASSISTANT_COMMAND",
+      "driverId": "alex",
+      "message": "Voice Command: \"navigate to school\" -> Response: \"🌐 Routing navigation guidance to Kid's ...\"",
+      "confidence": 96,
+      "sensors": [
+        "Microphone_Array",
+        "Natural_Language_Processor"
+      ]
+    },
+    {
+      "id": "log-1783222145681",
+      "timestamp": "2026-07-05T03:29:05.681Z",
+      "type": "VOICE_ASSISTANT_COMMAND",
+      "driverId": "alex",
+      "message": "Voice Command: \"set colour to Green\" -> Response: \"🎨 Ambient lighting adjusted to Sober Em...\"",
+      "confidence": 96,
+      "sensors": [
+        "Microphone_Array",
+        "Natural_Language_Processor"
+      ]
+    },
+    {
+      "id": "log-1783222139065",
+      "timestamp": "2026-07-05T03:28:59.065Z",
+      "type": "VOICE_ASSISTANT_COMMAND",
+      "driverId": "alex",
+      "message": "Voice Command: \"set colour to Purple\" -> Response: \"🎨 Ambient lighting adjusted to Sober Pu...\"",
+      "confidence": 96,
+      "sensors": [
+        "Microphone_Array",
+        "Natural_Language_Processor"
+      ]
+    },
+    {
+      "id": "log-1783222129430",
+      "timestamp": "2026-07-05T03:28:49.430Z",
+      "type": "VOICE_ASSISTANT_COMMAND",
+      "driverId": "alex",
+      "message": "Voice Command: \"set AC temperature to 27\" -> Response: \"❄️ Cabin cooling adjusted. Setting tempe...\"",
+      "confidence": 96,
+      "sensors": [
+        "Microphone_Array",
+        "Natural_Language_Processor"
+      ]
+    },
+    {
+      "id": "log-1783222078357",
+      "timestamp": "2026-07-05T03:27:58.357Z",
+      "type": "VOICE_ASSISTANT_COMMAND",
+      "driverId": "raj",
+      "message": "Voice Command: \"set AC temp to 27\" -> Response: \"❄️ Cabin cooling adjusted. Setting tempe...\"",
+      "confidence": 96,
+      "sensors": [
+        "Microphone_Array",
+        "Natural_Language_Processor"
+      ]
+    },
+    {
+      "id": "log-1783221783177",
+      "timestamp": "2026-07-05T03:23:03.177Z",
+      "type": "VOICE_ASSISTANT_COMMAND",
+      "driverId": "raj",
+      "message": "Voice Command: \"set AC temperature to 27 and Fan Speed 2 level 2\" -> Response: \"❄️ Cabin cooling adjusted. Setting tempe...\"",
+      "confidence": 96,
+      "sensors": [
+        "Microphone_Array",
+        "Natural_Language_Processor"
+      ]
+    },
+    {
+      "id": "log-1783221772740",
+      "timestamp": "2026-07-05T03:22:52.740Z",
+      "type": "VOICE_ASSISTANT_COMMAND",
+      "driverId": "raj",
+      "message": "Voice Command: \"set AC fan speed to 6\" -> Response: \"❄️ Cabin cooling adjusted. Setting tempe...\"",
+      "confidence": 96,
+      "sensors": [
+        "Microphone_Array",
+        "Natural_Language_Processor"
+      ]
+    },
+    {
+      "id": "log-1783221760514",
+      "timestamp": "2026-07-05T03:22:40.514Z",
+      "type": "VOICE_ASSISTANT_COMMAND",
+      "driverId": "raj",
+      "message": "Voice Command: \"and Fan speed 26\" -> Response: \"I'm sorry, I didn't quite catch that. Co...\"",
+      "confidence": 96,
+      "sensors": [
+        "Microphone_Array",
+        "Natural_Language_Processor"
+      ]
+    },
+    {
+      "id": "log-1783221752093",
+      "timestamp": "2026-07-05T03:22:32.093Z",
+      "type": "VOICE_ASSISTANT_COMMAND",
+      "driverId": "raj",
+      "message": "Voice Command: \"set AC 10 to 21\" -> Response: \"❄️ Cabin cooling adjusted. Setting tempe...\"",
+      "confidence": 96,
+      "sensors": [
+        "Microphone_Array",
+        "Natural_Language_Processor"
+      ]
+    },
+    {
+      "id": "log-1783221528130",
+      "timestamp": "2026-07-05T03:18:48.130Z",
+      "type": "VOICE_ASSISTANT_COMMAND",
+      "driverId": "alex",
+      "message": "Voice Command: \"set the AC temp to 21\" -> Response: \"❄️ Cabin cooling adjusted. Setting tempe...\"",
+      "confidence": 96,
+      "sensors": [
+        "Microphone_Array",
+        "Natural_Language_Processor"
+      ]
+    },
+    {
+      "id": "log-1783221512462",
+      "timestamp": "2026-07-05T03:18:32.462Z",
+      "type": "VOICE_ASSISTANT_COMMAND",
+      "driverId": "alex",
+      "message": "Voice Command: \"Status update\" -> Response: \"📊 Telemetry status is nominal. Cabin cl...\"",
+      "confidence": 96,
+      "sensors": [
+        "Microphone_Array",
+        "Natural_Language_Processor"
+      ]
+    },
+    {
+      "id": "log-1783221336688",
+      "timestamp": "2026-07-05T03:15:36.688Z",
+      "type": "VOICE_ASSISTANT_COMMAND",
+      "driverId": "alex",
+      "message": "Voice Command: \"Status update\" -> Response: \"I'm sorry, I didn't quite catch that. Co...\"",
+      "confidence": 96,
+      "sensors": [
+        "Microphone_Array",
+        "Natural_Language_Processor"
+      ]
+    },
+    {
+      "id": "log-1783221325537",
+      "timestamp": "2026-07-05T03:15:25.537Z",
+      "type": "VOICE_ASSISTANT_COMMAND",
+      "driverId": "alex",
+      "message": "Voice Command: \"Status update\" -> Response: \"I'm sorry, I didn't quite catch that. Co...\"",
+      "confidence": 96,
+      "sensors": [
+        "Microphone_Array",
+        "Natural_Language_Processor"
+      ]
+    },
+    {
+      "id": "log-1783221319148",
+      "timestamp": "2026-07-05T03:15:19.148Z",
+      "type": "VOICE_ASSISTANT_COMMAND",
+      "driverId": "alex",
+      "message": "Voice Command: \"Status update\" -> Response: \"I'm sorry, I didn't quite catch that. Co...\"",
+      "confidence": 96,
+      "sensors": [
+        "Microphone_Array",
+        "Natural_Language_Processor"
+      ]
+    },
+    {
+      "id": "log-1783218907646",
+      "timestamp": "2026-07-05T02:35:07.646Z",
+      "type": "MODEL_RE-TRAINING",
+      "message": "Edge AI Digital Twin model re-trained successfully. Epochs: 10, Final Accuracy: 96.8%",
+      "confidence": 100,
+      "sensors": [
+        "Onboard_TPU_Engine"
+      ]
+    }
+  ],
+  "learningHistory": [
+    {
+      "day": "Day 1",
+      "focus": "Seat Preference Calibration",
+      "accuracy": 82,
+      "parametersLearned": 3
+    },
+    {
+      "day": "Week 1",
+      "focus": "Climate & Playlist Adaptations",
+      "accuracy": 88,
+      "parametersLearned": 8
+    },
+    {
+      "day": "Month 1",
+      "focus": "Route Optimization & Range Forecasting",
+      "accuracy": 91,
+      "parametersLearned": 15
+    },
+    {
+      "day": "6 Months",
+      "focus": "Biometric Stress & Fatigue Correlates",
+      "accuracy": 95,
+      "parametersLearned": 27
+    },
+    {
+      "day": "1 Year",
+      "focus": "Comprehensive Cognitive Profile Fusion",
+      "accuracy": 98,
+      "parametersLearned": 45
+    }
+  ]
+}
