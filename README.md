@@ -1,4 +1,4 @@
-# Automatic Driver Recognition & AI Powered Driver Digital Twin
+# Autonomous Driver Recognition & AI Powered Driver Digital Twin
 
 A fully functional, high-fidelity hackathon prototype demonstrating an AI-powered in-vehicle personalization platform tailored for Tata Technologies.
 
@@ -8,9 +8,9 @@ The platform simulates an intelligent automotive environment that automatically 
 
 ## 🛠️ Technology Stack
 
-- **Frontend:** Next.js 15, TypeScript, Tailwind CSS, Framer Motion, React Query, Zustand, Recharts
-- **Backend:** Node.js, Express, JWT Authentication
-- **Database:** MongoDB (with an automatic local JSON file database fallback if MongoDB is unreachable)
+- **Frontend:** Next.js 15 (App Router), TypeScript, Tailwind CSS, Framer Motion, React Query, Zustand, Recharts, Lucide Icons
+- **Backend:** Node.js, Express, mongoose, JWT Authentication
+- **Database:** MongoDB Atlas (Cloud) / MongoDB Local, with a fully automatic local JSON file database fallback (`backend/local_db.json`) if MongoDB is unreachable.
 - **Deployment:** Docker Support (Docker Compose)
 
 ---
@@ -67,6 +67,27 @@ The repository comes pre-packaged with a root-level script engine that installs,
 
 ---
 
+## 💾 MongoDB Configuration & Seeding
+
+The application connects to MongoDB using Mongoose. To configure your own MongoDB connection:
+
+1. Create a `backend/.env` file with the following variable:
+   ```env
+   PORT=5000
+   MONGODB_URI=mongodb+srv://<username>:<password>@cluster.mongodb.net/<dbname>?retryWrites=true&w=majority
+   ```
+   > [!IMPORTANT]
+   > If your password contains special characters (like `@`, `:`, `/`), you **MUST** percent-encode them to prevent connection failures. For example, `@` becomes `%40`.
+   >
+   
+
+2. Seed your MongoDB database with default driver profiles and training histories:
+   ```bash
+   npm run seed --prefix backend
+   ```
+
+---
+
 ## 🐋 Running with Docker
 
 Alternatively, launch the entire stack (including a dedicated MongoDB container) using Docker:
@@ -81,13 +102,24 @@ docker-compose up --build
 
 The prototype features a **One-Click Demo Login** screen with preconfigured profile tokens:
 
-| Role | Profile | Biometric Signature | Primary Theme |
+| Role | Profile Name | Biometric ID | Primary Cockpit Theme |
 | :--- | :--- | :--- | :--- |
 | **Driver** | Raj Kumar | `face_raj_123` | Electric Blue |
-| **Engineer** | Aditi Sharma | `face_aditi_456` | Cyan & Purple |
-| **Fleet Manager** | John Doe | `face_john_789` | Amber Glow |
-| **Admin** | Alex Mercer | `face_alex_007` | Crimson Pink |
-| **Guest** | Chauffeur AI | `chauffeur_face` | Deep Purple |
+| **Owner (Male)** | Prasoon Mathur | `face_alex_007` | Crimson Pink |
+| **Owner (Female)** | Aditi Sharma | `face_aditi_456` | Cyan & Purple |
+
+---
+
+## 🧠 Interactive Voice Controls (NLP)
+
+The cockpit includes a natural language processing assistant. We utilize a **regex word boundary parser (`\b`)** to prevent command collisions (e.g. avoiding `"theatre"` triggering `"heat"` climate controls).
+
+### Sample Commands:
+- **Climate:** *"set AC temperature to 27"*, *"set blower level to 5"*, *"make it cool"*
+- **Lighting:** *"change ambient color to purple"*, *"set light to green"*
+- **Music:** *"play jazz music"*, *"play upbeat alert track"*
+- **Navigation:** *"navigate to school"*, *"get directions to movie theatre sector b"*
+- **Status:** *"check battery status"*, *"vehicle status update"*
 
 ---
 
@@ -97,16 +129,12 @@ The prototype features a **One-Click Demo Login** screen with preconfigured prof
 - `POST /api/auth/login` - Authenticates user and returns JWT + user profile mapping.
 
 ### 🚗 Drivers & Settings
-- `GET /api/drivers` - Lists all 6 profiles and their biometric configurations.
+- `GET /api/drivers` - Lists all 3 profiles and their biometric configurations.
 - `GET /api/drivers/:id` - Fetch details for a specific driver.
 - `PUT /api/drivers/:id` - Update vehicle personalization settings (seat, mirror coordinates, HVAC).
 
-### 🛠️ Maintenance & Telemetry
-- `GET /api/maintenance` - Retrieves real-time wear and remaining useful life (RUL) predictions.
-- `POST /api/maintenance/update` - Push simulated wear levels to diagnostics.
-
-### 🧠 Edge AI Simulator
-- `POST /api/ai/voice` - Dialog NLP parser (e.g., "I feel sleepy" triggers fatigue response and HVAC cold air).
+### 🧠 Edge AI Simulator & Logs
+- `POST /api/ai/voice` - Dialog NLP parser.
 - `POST /api/ai/train` - Simulates TPU neural network optimization loops.
 - `GET /api/ai/xai` - Retrieves Explainable AI model reason records.
 - `GET /api/ai/logs` - Retrieves system log traces.
