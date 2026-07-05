@@ -1,4 +1,5 @@
 'use client';
+// Triggering clean Vercel deployment with env variables
 
 import React, { useEffect, useRef } from 'react';
 import Link from 'next/link';
